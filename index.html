@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angled Boxes — Support &amp; Privacy Policy</title>
+    <meta
+      name="description"
+      content="Official Support and Privacy Policy page for Angled Boxes — a 75-level offline physics sliding puzzle game for iOS and Android."
+    />
+    <meta name="theme-color" content="#150D2B" />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-deep: #120626;
+        --bg-mid: #210b42;
+        --bg-glow: #3c166e;
+        --card-bg: rgba(45, 16, 84, 0.78);
+        --card-border: rgba(198, 124, 255, 0.35);
+        --text-main: #ffffff;
+        --text-soft: #d9c7f5;
+        --accent-gold: #ffcb2b;
+        --accent-gold-dark: #c97b00;
+        --accent-pink: #ff5ca8;
+        --accent-cyan: #2ee8c6;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        min-height: 100vh;
+        color: var(--text-main);
+        font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background:
+          radial-gradient(circle at 20% 10%, rgba(168, 85, 247, 0.28), transparent 45%),
+          radial-gradient(circle at 82% 22%, rgba(255, 92, 168, 0.2), transparent 42%),
+          radial-gradient(circle at 50% 85%, rgba(46, 232, 198, 0.14), transparent 50%),
+          linear-gradient(180deg, #240d47 0%, #16072e 55%, #0f0420 100%);
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .wrap {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 24px 20px 64px;
+      }
+
+      /* Top Bar */
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .nav-pill {
+        text-decoration: none;
+        color: var(--text-soft);
+        font-weight: 700;
+        font-size: 0.92rem;
+        padding: 8px 15px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(198, 124, 255, 0.25);
+        transition: all 0.18s ease;
+      }
+
+      .nav-pill:hover {
+        color: #fff;
+        background: rgba(198, 124, 255, 0.22);
+        transform: translateY(-1px);
+      }
+
+      .lang-switch {
+        display: inline-flex;
+        padding: 4px;
+        border-radius: 999px;
+        background: rgba(15, 4, 32, 0.72);
+        border: 1px solid var(--card-border);
+      }
+
+      .lang-btn {
+        border: none;
+        background: transparent;
+        color: var(--text-soft);
+        font-family: inherit;
+        font-weight: 800;
+        font-size: 0.84rem;
+        padding: 6px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        transition: all 0.18s ease;
+      }
+
+      .lang-btn.is-active {
+        background: linear-gradient(180deg, #ffe259 0%, #ffa800 100%);
+        color: #36105c;
+        box-shadow: 0 2px 8px rgba(255, 174, 0, 0.45);
+      }
+
+      /* Hero */
+      .hero {
+        text-align: center;
+        padding: 36px 24px 32px;
+        border-radius: 28px;
+        background: linear-gradient(180deg, rgba(78, 28, 140, 0.72) 0%, rgba(36, 12, 71, 0.88) 100%);
+        border: 2px solid var(--card-border);
+        box-shadow:
+          0 20px 50px rgba(7, 2, 18, 0.55),
+          inset 0 1px 0 rgba(255, 255, 255, 0.24);
+        margin-bottom: 24px;
+      }
+
+      .hero-logo {
+        width: min(210px, 56vw);
+        height: auto;
+        filter: drop-shadow(0 14px 26px rgba(10, 3, 24, 0.6));
+        margin-bottom: 14px;
+      }
+
+      .hero h1 {
+        font-family: 'Baloo 2', cursive;
+        font-size: clamp(1.9rem, 4.5vw, 2.5rem);
+        line-height: 1.15;
+        margin-bottom: 10px;
+        letter-spacing: 0.01em;
+      }
+
+      .hero p {
+        max-width: 580px;
+        margin: 0 auto 20px;
+        color: var(--text-soft);
+        font-size: 1.03rem;
+      }
+
+      .badges {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 14px;
+        border-radius: 999px;
+        font-size: 0.86rem;
+        font-weight: 800;
+        background: rgba(18, 6, 38, 0.62);
+        border: 1px solid rgba(198, 124, 255, 0.32);
+        color: #f4eaff;
+      }
+
+      .badge .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+      }
+
+      .dot-gold { background: var(--accent-gold); }
+      .dot-cyan { background: var(--accent-cyan); }
+      .dot-pink { background: var(--accent-pink); }
+
+      /* Cards */
+      .card {
+        background: var(--card-bg);
+        border: 1.5px solid var(--card-border);
+        border-radius: 24px;
+        padding: 28px 26px;
+        margin-bottom: 22px;
+        box-shadow:
+          0 14px 36px rgba(7, 2, 18, 0.42),
+          inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        backdrop-filter: blur(12px);
+      }
+
+      .card-title {
+        font-family: 'Baloo 2', cursive;
+        font-size: 1.55rem;
+        margin-bottom: 12px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .pill-tag {
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.74rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(46, 232, 198, 0.16);
+        color: var(--accent-cyan);
+        border: 1px solid rgba(46, 232, 198, 0.35);
+      }
+
+      .card p,
+      .card li {
+        color: var(--text-soft);
+        font-size: 0.98rem;
+      }
+
+      .card h3 {
+        font-family: 'Baloo 2', cursive;
+        font-size: 1.15rem;
+        color: #fff;
+        margin: 18px 0 6px;
+      }
+
+      .card ul {
+        padding-left: 20px;
+        margin: 8px 0 12px;
+      }
+
+      .card li {
+        margin-bottom: 6px;
+      }
+
+      /* CTA Button */
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .cta-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        font-family: 'Baloo 2', cursive;
+        font-size: 1.05rem;
+        font-weight: 800;
+        color: #36105c;
+        background: linear-gradient(180deg, #ffe852 0%, #ffae00 100%);
+        padding: 11px 22px;
+        border-radius: 15px;
+        box-shadow:
+          0 4px 0 #b86a00,
+          0 10px 22px rgba(10, 3, 24, 0.45);
+        transition: transform 0.12s ease;
+      }
+
+      .cta-btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .cta-btn:active {
+        transform: translateY(1px);
+      }
+
+      .email-text {
+        font-weight: 700;
+        color: #fff;
+        font-size: 0.95rem;
+      }
+
+      /* FAQ Grid */
+      .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 14px;
+        margin-top: 16px;
+      }
+
+      .faq-item {
+        background: rgba(18, 6, 38, 0.55);
+        border: 1px solid rgba(198, 124, 255, 0.22);
+        border-radius: 16px;
+        padding: 16px;
+      }
+
+      .faq-item strong {
+        display: block;
+        color: #fff;
+        margin-bottom: 6px;
+        font-size: 0.98rem;
+      }
+
+      .faq-item span {
+        color: var(--text-soft);
+        font-size: 0.9rem;
+      }
+
+      .highlight-box {
+        background: rgba(46, 232, 198, 0.1);
+        border: 1px solid rgba(46, 232, 198, 0.35);
+        border-radius: 16px;
+        padding: 14px 18px;
+        margin: 14px 0 18px;
+        color: #dffef7;
+        font-weight: 700;
+      }
+
+      footer {
+        text-align: center;
+        color: rgba(217, 199, 245, 0.65);
+        font-size: 0.88rem;
+        margin-top: 28px;
+      }
+
+      [data-lang-block] {
+        display: none;
+      }
+
+      html[data-lang='en'] [data-lang-block='en'] {
+        display: block;
+      }
+
+      html[data-lang='tr'] [data-lang-block='tr'] {
+        display: block;
+      }
+
+      @media (max-width: 560px) {
+        .card {
+          padding: 22px 18px;
+        }
+        .hero {
+          padding: 28px 18px 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <nav class="nav-links" aria-label="Navigation">
+          <a class="nav-pill" href="#support" data-i18n="navSupport">Support</a>
+          <a class="nav-pill" href="#privacy" data-i18n="navPrivacy">Privacy Policy</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" id="btn-en">EN</button>
+          <button type="button" class="lang-btn" id="btn-tr">TR</button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <img class="hero-logo" src="logo.png" alt="Angled Boxes" />
+        <h1>Angled Boxes</h1>
+
+        <div data-lang-block="en">
+          <p>
+            Slide colorful jelly blocks, bend gravity across 4 directions, and guide every ball
+            safely to the exit across 75 handcrafted physics puzzles.
+          </p>
+          <div class="badges">
+            <span class="badge"><span class="dot dot-gold"></span>75 Handcrafted Levels</span>
+            <span class="badge"><span class="dot dot-cyan"></span>100% Offline</span>
+            <span class="badge"><span class="dot dot-pink"></span>Zero Ads &amp; Zero Tracking</span>
+          </div>
+        </div>
+
+        <div data-lang-block="tr">
+          <p>
+            Renkli jöle blokları kaydır, 4 yönlü yerçekimini yönet ve 75 el yapımı fizik
+            bulmacasında tüm daireleri güvenle çıkışa ulaştır.
+          </p>
+          <div class="badges">
+            <span class="badge"><span class="dot dot-gold"></span>75 El Yapımı Bölüm</span>
+            <span class="badge"><span class="dot dot-cyan"></span>%100 Çevrimdışı</span>
+            <span class="badge"><span class="dot dot-pink"></span>Reklamsız &amp; Veri Toplamaz</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPORT SECTION -->
+      <section class="card" id="support">
+        <div data-lang-block="en">
+          <h2 class="card-title">Support &amp; Help <span class="pill-tag">iOS &amp; Android</span></h2>
+          <p>
+            Need help with a level, found a bug, or have feedback about Angled Boxes? We are happy to
+            help! Reach out anytime via email and we will get back to you as soon as possible.
+          </p>
+
+          <div class="cta-row">
+            <a class="cta-btn" href="mailto:atakrblt35@gmail.com?subject=Angled%20Boxes%20Support">
+              Contact Support
+            </a>
+            <span class="email-text">atakrblt35@gmail.com</span>
+          </div>
+
+          <div class="faq-grid">
+            <div class="faq-item">
+              <strong>How do I play?</strong>
+              <span>Swipe squares, rectangles, and angled triangles to clear a path. Gravity rolls the balls down ramps toward the exit door.</span>
+            </div>
+            <div class="faq-item">
+              <strong>Stuck on a puzzle?</strong>
+              <span>Use the Undo button to step back or tap Hint anytime—our built-in solver calculates the next winning move instantly offline.</span>
+            </div>
+            <div class="faq-item">
+              <strong>Where is my progress saved?</strong>
+              <span>Your unlocked levels, star ratings, language, music, sound, and haptic preferences are saved locally on your device.</span>
+            </div>
+            <div class="faq-item">
+              <strong>Does it work offline?</strong>
+              <span>Yes! Angled Boxes is 100% playable offline with no internet connection, no account login, and no ads.</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-lang-block="tr">
+          <h2 class="card-title">Destek ve Yardım <span class="pill-tag">iOS &amp; Android</span></h2>
+          <p>
+            Bir bölümde takıldın mı, bir hata mı buldun ya da önerin mi var? Angled Boxes hakkında her
+            konuda bize e-posta ile ulaşabilirsin; en kısa sürede dönüş yapıyoruz.
+          </p>
+
+          <div class="cta-row">
+            <a class="cta-btn" href="mailto:atakrblt35@gmail.com?subject=Angled%20Boxes%20Destek">
+              Destek İle İletişime Geç
+            </a>
+            <span class="email-text">atakrblt35@gmail.com</span>
+          </div>
+
+          <div class="faq-grid">
+            <div class="faq-item">
+              <strong>Nasıl oynanır?</strong>
+              <span>Kare, dikdörtgen ve üçgen blokları kaydırarak yolu aç. Daireler yerçekimi ve rampalarla akarak çıkış kapısına ulaşır.</span>
+            </div>
+            <div class="faq-item">
+              <strong>Bir bölümde takıldım!</strong>
+              <span>Geri Al ile son hamleni geri alabilir veya İpucu butonuna basarak çevrimdışı akıllı çözücüden anında sonraki hamleyi görebilirsin.</span>
+            </div>
+            <div class="faq-item">
+              <strong>İlerlemem nerede saklanıyor?</strong>
+              <span>Açılan bölümler, yıldızların, dil, müzik, ses ve titreşim ayarların yalnızca kendi cihazında yerel olarak saklanır.</span>
+            </div>
+            <div class="faq-item">
+              <strong>İnternetsiz oynanır mı?</strong>
+              <span>Evet! Angled Boxes %100 çevrimdışı, reklamsız ve üyelik gerektirmeden oynanabilir.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRIVACY POLICY SECTION -->
+      <section class="card" id="privacy">
+        <div data-lang-block="en">
+          <h2 class="card-title">Privacy Policy <span class="pill-tag">Effective Dec 2026</span></h2>
+          <div class="highlight-box">
+            Short version: Angled Boxes does NOT collect, store, track, or share any personal data.
+          </div>
+
+          <h3>1. Information We Collect</h3>
+          <p>
+            Angled Boxes does not collect, transmit, or share any personal information, usage
+            analytics, location data, advertising identifiers (IDFA/AAID), or device identifiers.
+          </p>
+
+          <h3>2. Local Device Storage</h3>
+          <p>
+            Game progress (completed levels and earned stars) and user preferences (language, music,
+            sound effects, and haptics) are stored exclusively on your own device using local storage
+            and are never sent to any external server. Deleting the app removes this local data.
+          </p>
+
+          <h3>3. Third-Party Services &amp; Advertising</h3>
+          <p>
+            Angled Boxes contains no third-party advertisements, no analytics SDKs, no social media
+            trackers, and no in-app purchases.
+          </p>
+
+          <h3>4. Children's Privacy</h3>
+          <p>
+            Because Angled Boxes collects zero personal data from any user, it is safe for players of
+            all ages and complies with COPPA and GDPR requirements.
+          </p>
+
+          <h3>5. Changes &amp; Contact</h3>
+          <p>
+            If this Privacy Policy is updated in the future (for example, if optional features are
+            added), the revised policy will be posted on this page with an updated effective date.
+            For any privacy questions, contact the developer at
+            <strong>atakrblt35@gmail.com</strong>.
+          </p>
+        </div>
+
+        <div data-lang-block="tr">
+          <h2 class="card-title">Gizlilik Politikası <span class="pill-tag">Aralık 2026</span></h2>
+          <div class="highlight-box">
+            Kısa özet: Angled Boxes hiçbir kişisel verinizi toplamaz, saklamaz, takip etmez veya
+            üçüncü taraflarla paylaşmaz.
+          </div>
+
+          <h3>1. Toplanan Bilgiler</h3>
+          <p>
+            Angled Boxes; kişisel bilgi, kullanım analitiği, konum verisi, reklam kimliği
+            (IDFA/AAID) veya cihaz kimliği dahil olmak üzere hiçbir kullanıcı verisini toplamaz ve
+            herhangi bir sunucuya iletmez.
+          </p>
+
+          <h3>2. Cihaz İçi Yerel Depolama</h3>
+          <p>
+            Oyun ilerlemeniz (tamamlanan bölümler ve kazanılan yıldızlar) ile ayarlarınız (dil,
+            müzik, ses efektleri ve titreşim) yalnızca kendi cihazınızda yerel depolamada saklanır.
+            Uygulamayı sildiğinizde bu yerel veriler cihazınızdan kaldırılır.
+          </p>
+
+          <h3>3. Üçüncü Taraf Servisler ve Reklamlar</h3>
+          <p>
+            Angled Boxes içinde üçüncü taraf reklam ağı, analitik SDK'sı, takip aracı veya uygulama
+            içi satın alma bulunmamaktadır.
+          </p>
+
+          <h3>4. Çocukların Gizliliği</h3>
+          <p>
+            Uygulama hiçbir kullanıcıdan kişisel veri toplamadığı için her yaştan oyuncu için
+            güvenlidir; KVKK, GDPR ve COPPA standartlarıyla uyumludur.
+          </p>
+
+          <h3>5. Değişiklikler ve İletişim</h3>
+          <p>
+            Gelecekte yeni özellikler eklendiği takdirde bu Gizlilik Politikası güncellenerek bu
+            sayfada yayınlanacaktır. Gizlilikle ilgili tüm sorularınız için geliştiriciye
+            <strong>atakrblt35@gmail.com</strong> adresinden ulaşabilirsiniz.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        &copy; 2026 Ata Karabulut &bull; Angled Boxes
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        const html = document.documentElement;
+        const btnEn = document.getElementById('btn-en');
+        const btnTr = document.getElementById('btn-tr');
+        const navSupport = document.querySelector('[data-i18n="navSupport"]');
+        const navPrivacy = document.querySelector('[data-i18n="navPrivacy"]');
+
+        function setLang(lang) {
+          html.setAttribute('data-lang', lang);
+          html.lang = lang;
+          btnEn.classList.toggle('is-active', lang === 'en');
+          btnTr.classList.toggle('is-active', lang === 'tr');
+          if (navSupport) navSupport.textContent = lang === 'tr' ? 'Destek' : 'Support';
+          if (navPrivacy) navPrivacy.textContent = lang === 'tr' ? 'Gizlilik Politikası' : 'Privacy Policy';
+        }
+
+        const initial =
+          (navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+        setLang(initial);
+
+        btnEn.addEventListener('click', function () { setLang('en'); });
+        btnTr.addEventListener('click', function () { setLang('tr'); });
+      })();
+    </script>
+  </body>
+</html>
